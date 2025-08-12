@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/utility.css">
+</head>
+
+<body>
+    <div class="container flex bg-black">
+        <div class="left ">
+            <div class="cross">
+                <img src="svgs/cross.svg" alt="" srcset="">
+            </div>
+            <div class="home bg-grey rounded p-1">
+                <div class="logo invert"><img src="svgs/logo.svg" alt=""></div>
+                <ul>
+                    <li><img class="invert" src="svgs/home.svg" alt="home">Home</li>
+                    <li><img class="invert" src="svgs/search.svg" alt="home">Search</li>
+                </ul>
+            </div>
+            <div class="library bg-grey rounded p-1">
+
+                <h2 class="heading"> <img height="24" width="24" src="svgs/library.svg" alt="" srcset="">Your Library
+                </h2>
+                <div class="songList">
+                    <ul>
+
+                    </ul>
+                </div>
+                <div class="footer">
+                    <div><a href="https://www.spotify.com/in-en/legal/"><span>Legal</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/safetyandprivacy/"><span>Safety & Privacy
+                                Center</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/"><span>Privacy Policy</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/legal/cookies-policy/"><span>Cookies</span></a></div>
+                    <div><a href="https://www.spotify.com/in-en/legal/privacy-policy/#s3"><span>About Ads</span></a>
+                    </div>
+                    <div><a href="https://www.spotify.com/in-en/accessibility/"><span>Accessibility</span></a></div>
+                </div>
+            </div>
+        </div>
+        <div class="right bg-grey rounded">
+            <div class="header">
+                <div class="nav">
+                    <div class="hamburger">
+                        <img src="svgs/hamburger.svg" alt="">
+                    </div>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="14" width="8.75" viewBox="0 0 320 512">
+                        <path fill="#838486"
+                            d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" height="14" width="8.75" viewBox="0 0 320 512">
+                        <path fill="#838486"
+                            d="M311.1 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L243.2 256 73.9 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z" />
+                    </svg>
+                </div>
+                <div class="buttons">
+                    <button class="signupbtn">SignUp</button>
+                    <button class="loginbtn">Log in</button>
+                </div>
+            </div>
+            <div class="spotifyPlaylists">
+                <h1>Spotify Playlists</h1>
+                <div class="cardContainer">
+                </div>
+            </div>
+            <div class="playbar">
+                <div class="abovebar">
+                    <div class="songinfo"></div>
+                    <div class="songbtns">
+                        <img id="previous" height="35" width="35" src="svgs/prevsong.svg" alt="" srcset="">
+                        <img id="play" height="40" width="40" src="svgs/play.svg" alt="" srcset="">
+                        <img id="next" height="35" width="35" src="svgs/nextsong.svg" alt="" srcset="">
+                    </div>
+                    <div class="playbar-right">
+                        <div class="songtime"></div>
+                        <div class="volume">
+                            <img src="svgs/volume.svg" alt="" srcset="">
+                            <div class="range">
+                                <input type="range" name="volume" class="vol-range">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="seekbar">
+                    <div class="circle"></div>
+                </div>
+            </div>
+
+        </div>
+        <script src="script.js"></script>
+
+
+        <!-- Popup Modal for Playlist Songs -->
+        <div id="playlistPopup" class="popup-overlay">
+            <div class="popup-content">
+                <div class="popup-header">
+                    <h2 id="popupTitle">Playlist</h2>
+                    <span id="popupClose" class="popup-close">&times;</span>
+                </div>
+                <ul id="popupSongList" class="popup-song-list"></ul>
+            </div>
+        </div>
+</body>
+</html>
